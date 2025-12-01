@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COMUC - Portal de Inscrições</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="home">
+
+  <!-- SPLASH SCREEN -->
+  <div class="splash-screen" id="splashScreen">
+    <div class="splash-background"></div>
+    <div class="splash-content">
+      <div class="splash-logo-container">
+        <img src="img/menu-icon.png" alt="Logo do Evento" class="splash-logo" />
+      </div>
+      <h1 class="splash-title">Bem-vindo</h1>
+      <p class="splash-subtitle">ao site oficial do</p>
+      <h2 class="splash-event-name">COMUC</h2>
+      <div class="splash-decorative-line"></div>
+      <p class="splash-tagline">Um Encontro Transformador</p>
+      <div class="splash-loader">
+        <div class="loader-dot"></div>
+        <div class="loader-dot"></div>
+        <div class="loader-dot"></div>
+      </div>
+    </div>
+    <div class="splash-particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+  </div>
+
+  <!-- BACKGROUND DECORATIVO -->
+  <div class="bg-decoration">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon"></span>
+        <img src="img/menu-icon.png" alt="Logo do Evento" class="logo-image" />
+      </div>
+      <button class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link">Início</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#memorias" class="nav-link">Galeria</a></li>
+        <li><a href="#inscricao" class="nav-link">Inscrição</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home-hero">
+    <div class="hero-background">
+        <div class="Início"></div>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Evento Especial 2025</div>
+      <h1 class="hero-title">Um Encontro Transformador</h1>
+      <p class="hero-subtitle">Viva momentos inesquecíveis de fé, adoração e comunhão. Junte-se a nós em um evento que marca vidas e renova espíritos.</p>
+      <button class="btn-primary btn-lg" onclick="document.getElementById('inscricao').scrollIntoView({behavior: 'smooth'})">
+        <span class="btn-text">Inscreva-se Agora</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll para explorar</span>
+      <div class="scroll-icon">
+        <div class="scroll-wheel"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- CARDS DESTAQUES -->
+  <section class="cards-section">
+    <div class="section-header">
+      <h2>Informações do Evento</h2>
+      <div class="header-line"></div>
+    </div>
+    <div class="cards-container">
+      <article class="card card-1">
+        <div class="card-icon-wrapper">
+          <div class="card-icon">📅</div>
+        </div>
+        <h3>Quando</h3>
+        <p class="card-date">1 a 4 de Março</p>
+        <p class="card-subtitle">Quatro dias de evento</p>
+      </article>
+
+      <article class="card card-2">
+        <div class="card-icon-wrapper">
+          <div class="card-icon">📍</div>
+        </div>
+        <h3>Onde</h3>
+        <p class="card-date">Centro de Eventos</p>
+        <p class="card-subtitle">Local a confirmar</p>
+      </article>
+
+      <article class="card card-3">
+        <div class="card-icon-wrapper">
+          <div class="card-icon">👥</div>
+        </div>
+        <h3>Para Quem</h3>
+        <p class="card-date">Toda a família</p>
+        <p class="card-subtitle">Ministério infantil disponível</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="sobre">
+    <div class="section-header">
+      <h2>Sobre o Evento</h2>
+      <div class="header-line"></div>
+    </div>
+    <p class="section-intro">O Evento da Igreja é um encontro que reúne líderes, missionários e membros para quatro dias intensos de adoração, ensinamentos e capacitação espiritual. Um momento especial de renovação e fortalecimento da fé.</p>
+    
+    <div class="sobre-details">
+      <div class="detail-item detail-1">
+        <div class="detail-icon">🎵</div>
+        <h4>Adoração e Louvor</h4>
+        <p>Momentos intensos de adoração com cantores e bandas que tocam o coração</p>
+      </div>
+      <div class="detail-item detail-2">
+        <div class="detail-icon">📖</div>
+        <h4>Pregações Abençoadas</h4>
+        <p>Preletores nacionais e internacionais compartilhando a Palavra de forma poderosa</p>
+      </div>
+      <div class="detail-item detail-3">
+        <div class="detail-icon">🤝</div>
+        <h4>Comunhão</h4>
+        <p>Momentos de integração e fortalecimento de laços fraternos</p>
+      </div>
+      <div class="detail-item detail-4">
+        <div class="detail-icon">🔥</div>
+        <h4>Renovação Espiritual</h4>
+        <p>Experiências transformadoras com a presença de Deus</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEMÓRIAS -->
+  <section class="memorias" id="memorias">
+    <div class="section-header">
+      <h2>Edição Anterior</h2>
+      <div class="header-line"></div>
+    </div>
+    <p class="section-intro">Reviva os momentos especiais de nossos eventos passados</p>
+
+    <div class="carousel-wrapper">
+        <div class="card-foto flip-card">
+          <div class="flip-inner">
+            <div class="flip-front">
+              <div class="placeholder-img" style="background: linear-gradient(135deg, #6B4423 0%, #744d1c 100%);">
+                <span class="year-display">2025</span>
+              </div>
+            </div>
+            <div class="flip-back">
+              <p class="flip-title">EU SOU</p>
+              <p class="flip-desc">Identidade em Cristo - 2025</p>
+              <a href="galerias/2025.html" class="btn-secondary">Ver Fotos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+  </section>
+
+  <!-- INSCRIÇÃO -->
+  <section id="inscricao" class="inscricao">
+    <div class="inscricao-container">
+      <div class="inscricao-header">
+        <h2>Faça sua Inscrição</h2>
+        <p>Preencha o formulário abaixo para garantir sua participação no evento</p>
+      </div>
+      
+      <form class="form-container" id="formInscricao">
+        <div class="form-group">
+          <label for="fullName">
+            <span class="label-icon">👤</span>
+            Nome Completo *
+          </label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Seu nome completo">
+          <div class="input-underline"></div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">
+              <span class="label-icon">✉️</span>
+              Email *
+            </label>
+            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+            <div class="input-underline"></div>
+          </div>
+          <div class="form-group">
+            <label for="phone">
+              <span class="label-icon">📱</span>
+              Telefone *
+            </label>
+            <input type="tel" id="phone" name="phone" required placeholder="(00) 00000-0000">
+            <div class="input-underline"></div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="church">
+              <span class="label-icon">⛪</span>
+              Igreja/Comunidade *
+            </label>
+            <input type="text" id="church" name="church" required placeholder="Nome da sua igreja">
+            <div class="input-underline"></div>
+          </div>
+          <div class="form-group">
+            <label for="category">
+              <span class="label-icon">🎯</span>
+              Categoria *
+            </label>
+            <select id="category" name="category" required>
+              <option value="">Selecione uma categoria</option>
+              <option value="lider">Líder</option>
+              <option value="missionario">Missionário</option>
+              <option value="membro">Membro</option>
+            </select>
+            <div class="input-underline"></div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="observations">
+            <span class="label-icon">📝</span>
+            Observações
+          </label>
+          <textarea id="observations" name="observations" placeholder="Alguma informação adicional?" rows="4"></textarea>
+          <div class="input-underline"></div>
+        </div>
+
+        <button type="submit" class="btn-primary btn-lg btn-submit">
+          <span class="btn-text">Confirmar Inscrição</span>
+          <span class="btn-arrow">✓</span>
+        </button>
+        <p class="form-info">✨ Seus dados serão salvos em um banco de dados de IEAD</p>
+      </form>
+
+      <!-- QR CODE (inicialmente oculto) -->
+      <div id="qrContainer" style="display:none; margin-top: 30px; text-align:center;">
+        <h3>Finalize sua inscrição</h3>
+        <p>Use o QR Code abaixo para realizar o pagamento</p>
+        <a href="qrcode.html"></a>
+        <img id="qrCode" width="280" style="border-radius:12px; margin-top:10px;" src="img/qrcode-pix.png"/>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-main">
+            <div class="footer-section">
+                <h4></h4>
+                    <p>Lanchonete</p>
+                    <p>Acessibilidade</p>
+                    <p>Estacionamento</p>  
+            </div>
+        <div class="footer-section">
+          <h4>Contato</h4>
+          <p>Email:adplanaltina@gmail.com</p>
+          <p>Telefone: (61) 9 9999-9999</p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Endereço</h4>
+            <p>Setor de Educação-Planaltina, Brasília-DF </p>
+        </div>
+
+        <div class="footer-section">
+          <h4>Siga-nos</h4>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/comucadplanaltina/" class="social-link" title="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.057-1.645.069-4.849.069-3.204 0-3.584-.012-4.849-.069-3.259-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zM5.838 12a6.162 6.162 0 1 1 12.324 0 6.162 6.162 0 0 1-12.324 0zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm4.965-10.322a1.44 1.44 0 1 1 2.881.001 1.44 1.44 0 0 1-2.881-.001z"/>
+              </svg>
+            </a>
+
+            <a href="https://www.youtube.com/@ADPlanaltinaMadureira" class="social-link" title="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+            <a href="" class="social-link" title="Telegram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a11.955 11.955 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.365-1.337.185-.437-.148-1.33-.414-1.979-.612-.8-.27-.287-.42.529-.495 2.047-.24 3.81-.595 5.193-1.041 1.211-.38 2.302-.822 3.202-1.708.597-.573 1.1-1.326 1.312-2.126.212-.801.115-1.409-.182-1.891z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 COMUC — Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

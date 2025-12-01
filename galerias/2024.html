@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Galeria 2024 - Evento da Igreja</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="galeria.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="gal-navbar">
+    <button class="nav-btn nav-back" id="btnBack" title="Voltar">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <div class="nav-title">✨ Galeria 2024 ✨</div>
+    <div class="nav-spacer"></div>
+  </nav>
+
+  <!-- HEADER DO EVENTO -->
+  <section class="event-header">
+    <div class="event-header-content">
+      <div class="event-info">
+        <h1 class="event-year">2024</h1>
+        <h2 class="event-title">Vencedores</h2>
+        <p class="event-desc">Um ano de vitórias, crescimento espiritual e momentos inesquecíveis. Reviva os destaques deste evento transformador que marcou a história da nossa comunidade.</p>
+        <div class="event-stats">
+          <div class="stat">
+            <span class="stat-icon">📅</span>
+            <span class="stat-text">4 Dias Intensos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">👥</span>
+            <span class="stat-text">500+ Participantes</span>
+          </div>
+          <div class="stat">
+            <span class="stat-icon">📸</span>
+            <span class="stat-text">200+ Fotos</span>
+          </div>
+        </div>
+      </div>
+      <div class="event-decoration">
+        <div class="deco-blob deco-1"></div>
+        <div class="deco-blob deco-2"></div>
+        <div class="deco-blob deco-3"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA HORIZONTAL -->
+  <section class="gallery-section">
+    <div class="gallery-container">
+      <div class="gallery-wrapper">
+        <div class="gallery-scroll" id="galleryScroll">
+          <!-- IMAGENS SERÃO INSERIDAS AQUI -->
+        </div>
+      </div>
+      
+      <!-- CONTROLES -->
+      <div class="gallery-controls">
+        <button class="control-btn control-prev" id="btnPrev" title="Anterior">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+        <div class="gallery-indicator" id="indicator"></div>
+        <button class="control-btn control-next" id="btnNext" title="Próximo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- DICA DE INTERAÇÃO -->
+    <div class="gallery-hint">
+      <span class="hint-icon">👆</span>
+      <span class="hint-text">Arraste para explorar • Clique para ampliar</span>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lbClose">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <div class="lightbox-content">
+      <img id="lbImage" src="" alt="Imagem ampliada" />
+      <div class="lightbox-info">
+        <p class="lightbox-counter"><span id="currentImg">1</span> / <span id="totalImg">1</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="gal-footer">
+    <p>© 2025 Evento da Igreja — Galeria de Memórias Sagradas</p>
+    <a href="#" class="footer-link">← Voltar ao site</a>
+  </footer>
+
+  <script src="galeria.js"></script>
+</body>
+</html>
